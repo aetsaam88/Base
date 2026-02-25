@@ -19,7 +19,8 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"] 
+      // Agar src use kar rahe hain toh: "@/*": ["./src/*"]
     }
   },
   "include": [
